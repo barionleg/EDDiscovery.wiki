@@ -1,6 +1,8 @@
 [Welcome to the EDDiscovery wiki!
 ](https://github.com/barionleg/EDDiscovery/wiki/Home/)
 
+https://github.com/EDDiscovery/EDDiscovery/wiki
+
 need fixes
 
 https://barionleg.github.io/EDDiscovery/WebSite/EDD/index.html
