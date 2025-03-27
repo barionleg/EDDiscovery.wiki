@@ -3,6 +3,9 @@
 
 https://github.com/EDDiscovery/EDDiscovery/wiki
 
+![image](https://github.com/user-attachments/assets/2674578b-5d1d-41ab-9f74-8fd2209ab1ef)
+
+
 need fixes
 
 https://barionleg.github.io/EDDiscovery/WebSite/EDD/index.html
